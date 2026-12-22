@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grupo Tonali México · Bienes raíces en Morelos y Acapulco</title>
+<meta name="description" content="Casas, departamentos, terrenos, locales y naves industriales en Morelos, Acapulco y CDMX. Grupo Tonali México te atiende por WhatsApp de lunes a domingo.">
+<meta name="theme-color" content="#170D06">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Grupo Tonali México">
+<meta property="og:title" content="Grupo Tonali México · Tu lugar bajo el sol">
+<meta property="og:description" content="Bienes raíces en Morelos, Acapulco y Ciudad de México. Casas, departamentos, terrenos, locales y naves industriales con precio claro.">
+<!-- Nota: og:image debe ser una URL absoluta al publicar el sitio -->
+<meta property="og:image" content="assets/img/021-whatsapp-image-20261221-174812.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.className = 'js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+<script src="script.js" defer></script>
+<noscript><style>#loader{display:none!important}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "RealEstateAgent"],
+  "name": "Grupo Tonali México Bienes Raíces",
+  "description": "Compra y venta de casas, departamentos, terrenos, locales comerciales, terrenos para desarrollos y naves industriales en Morelos, Acapulco y Ciudad de México.",
+  "telephone": "+525572422238",
+  "image": "assets/logo.png",
+  "areaServed": ["Morelos", "Acapulco", "Ciudad de México"],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "08:00",
+    "closes": "19:00"
+  }]
+}
+</script>
+</head>
+<body>
+
+<!-- ============ CARGADOR ============ -->
+<div id="loader" role="status" aria-label="Cargando Grupo Tonali México">
+  <div class="ld__stage" aria-hidden="true">
+    <div class="ld__disc"></div>
+    <svg class="ld__rays" viewBox="-300 -300 600 600" id="ldRays"></svg>
+    <svg class="ld__spiral spiral" viewBox="0 0 600 600" data-spiral data-r0="6" data-r1="190" data-turns="3"></svg>
+  </div>
+  <p class="ld__count" aria-hidden="true"><span id="ldNum">000</span><i>%</i></p>
+  <p class="ld__t">Abriendo la puerta a tu nuevo hogar</p>
+  <p class="ld__s">Grupo Tonali México · Bienes Raíces</p>
+</div>
+
+<div class="progress" aria-hidden="true"><i></i></div>
+<div id="glow" aria-hidden="true"></div>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ============ ENCABEZADO ============ -->
+<header class="hd" id="hd">
+  <div class="hd__bar">
+    <a class="hd__logo" href="#inicio" aria-label="Grupo Tonali México, inicio"><img src="assets/logo.png" alt="Logotipo de Grupo Tonali México" width="454" height="310"></a>
+    <nav class="hd__nav" aria-label="Navegación principal">
+      <a href="#propiedades">Propiedades</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#plazas">Plazas</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn--gold btn--sm hd__cta" data-wa data-msg="Hola, quiero agendar una visita con Grupo Tonali México." href="#contacto"><span>Quiero agendar mi visita</span></a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#inicio" style="--i:0">Inicio</a>
+    <a href="#propiedades" style="--i:1">Propiedades</a>
+    <a href="#servicios" style="--i:2">Servicios</a>
+    <a href="#plazas" style="--i:3">Plazas</a>
+    <a href="#proceso" style="--i:4">Proceso</a>
+    <a href="#faq" style="--i:5">FAQ</a>
+    <a href="#contacto" style="--i:6">Contacto</a>
+  </nav>
+  <a class="btn btn--gold menu__cta" data-wa data-msg="Hola, quiero agendar una visita con Grupo Tonali México." href="#contacto"><span>Quiero agendar mi visita</span></a>
+</div>
+
+<!-- Riel solar (solo escritorio) -->
+<nav class="rail" id="rail" aria-label="Progreso de la página">
+  <i class="rail__line"></i>
+  <span class="rail__sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#F4B01E"/><g stroke="#F4B01E" stroke-width="1.4" stroke-linecap="round"><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></g></svg></span>
+  <a href="#inicio" data-t="Inicio"><b>Inicio</b></a>
+  <a href="#tonali" data-t="Tonali"><b>Tonali</b></a>
+  <a href="#propiedades" data-t="Propiedades"><b>Propiedades</b></a>
+  <a href="#brisas" data-t="Brisas"><b>Brisas Guitarrón</b></a>
+  <a href="#galeria" data-t="Galería"><b>Galería</b></a>
+  <a href="#servicios" data-t="Servicios"><b>Servicios</b></a>
+  <a href="#plazas" data-t="Plazas"><b>Plazas</b></a>
+  <a href="#presupuesto" data-t="Presupuesto"><b>Presupuesto</b></a>
+  <a href="#proceso" data-t="Proceso"><b>Proceso</b></a>
+  <a href="#porque" data-t="Por qué Tonali"><b>Por qué Tonali</b></a>
+  <a href="#faq" data-t="FAQ"><b>Preguntas</b></a>
+  <a href="#contacto" data-t="Contacto"><b>Contacto</b></a>
+</nav>
+
+<main id="contenido">
+
+<!-- ============ 6.1 HERO · AMANECER ============ -->
+<section class="hero s-dark grain" id="inicio" data-scrub="exit" aria-label="Grupo Tonali México, bienes raíces">
+  <canvas class="hero__dust" id="heroDust" aria-hidden="true"></canvas>
+  <div class="hero__halo" aria-hidden="true"></div>
+
+  <div class="hero__art" id="heroArt">
+    <div class="sun hin" style="--i:0" aria-hidden="true"><svg id="sunSvg" viewBox="-300 -300 600 600"></svg></div>
+    <div class="portal hin" style="--i:1">
+      <div class="portal__tilt" id="portalTilt">
+        <div class="portal__circle">
+          <img src="assets/img/021-whatsapp-image-20261221-174812.jpg" alt="Terraza con comedor, alberca, jacuzzi y vista abierta a la bahía de Acapulco en la casa de Brisas Guitarrón" width="1600" height="1200" fetchpriority="high">
+        </div>
+        <i class="portal__ring portal__ring--a" aria-hidden="true"></i>
+        <i class="portal__ring portal__ring--b" aria-hidden="true"></i>
+      </div>
+    </div>
+
+    <a class="gcard gcard--1 hin" style="--i:5" href="#propiedades">
+      <img src="assets/img/002-whatsapp-image-20261221-174751.jpg" alt="Salas y alberca de la casa en Brisas Guitarrón" width="104" height="104" loading="lazy">
+      <span><small><i class="live"></i> Acapulco · Vista a la bahía</small><strong>Casa con alberca</strong><em>$10,000,000</em></span>
+    </a>
+    <a class="gcard gcard--2 hin" style="--i:6" href="#propiedades">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#3B2110"/><g class="spiral"><path d="M24 24 m0 0" fill="none"/></g><circle cx="24" cy="24" r="9" fill="#F4B01E"/><path d="M24 24m-2 0a2 2 0 1 1 4 0a5 5 0 1 1 -8 -2" fill="none" stroke="#3B2110" stroke-width="1.6"/></svg>
+      <span><small><i class="live"></i> Morelos · Casa Lantana</small><strong>Proyecto 2026</strong><em>$5,300,000</em></span>
+    </a>
+    <a class="gcard gcard--3 hin" style="--i:7" href="#propiedades">
+      <img src="assets/img/053-whatsapp-image-20261221-180719.jpg" alt="Terreno de 513 metros cuadrados con pasto y pinos" width="104" height="104" loading="lazy">
+      <span><small><i class="live"></i> Morelos · María Candelaria</small><strong>Terreno 513 m²</strong><em>$650,000</em></span>
+    </a>
+  </div>
+
+  <div class="hero__in wrap">
+    <div class="hero__txt">
+      <p class="eyebrow eyebrow--line hin" style="--i:0"><i></i>Grupo Tonali México · Bienes Raíces</p>
+      <h1 class="h1">
+        <span class="ln"><span class="hin-ln" style="--i:0">Tu lugar</span></span>
+        <span class="ln"><span class="hin-ln" style="--i:1"><em>bajo el sol.</em></span></span>
+      </h1>
+      <p class="hero__sub hin" style="--i:3">Casas, departamentos, terrenos, locales y naves industriales en Morelos, Acapulco y Ciudad de México. Te acompañamos desde la primera visita hasta que tienes las llaves en la mano.</p>
+      <div class="hero__cta hin" style="--i:4">
+        <a class="btn btn--gold" href="#propiedades"><span>Quiero ver propiedades</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--line" data-wa data-msg="Hola, vi la página de Grupo Tonali México y me gustaría hablar con un asesor." href="#contacto"><svg class="wa-i" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.7 1.9 6.600L3.200 29l7.100-1.900c1.800 1 3.800 1.500 5.700 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.900c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-4.200 1.100 1.100-4.100-.3-.4a10.200 10.200 0 0 1-1.600-5.400C5.500 9.900 10.200 5.300 16 5.300s10.500 4.600 10.500 10.200S21.800 25.900 16 25.900zm5.700-7.600c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.500 8.500 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.800 3.800 0 0 0-1.200 2.800c0 1.700 1.200 3.300 1.400 3.500s2.400 3.700 5.800 5.100c2.100.9 2.900.9 3.900.8.600-.1 1.900-.8 2.200-1.600s.3-1.400.2-1.600-.3-.2-.6-.4z"/></svg><span>Hablar con un asesor</span></a>
+      </div>
+      <ul class="hero__facts hin" style="--i:5" aria-label="Datos de atención">
+        <li>Lunes a domingo · 8:00–19:00</li>
+        <li>Morelos · Acapulco · CDMX</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="scroll-hint" aria-hidden="true"><span>Desliza</span><i></i></p>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__row">
+      <span>Casas</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Departamentos</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Terrenos</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Locales comerciales</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Terrenos para desarrollos</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Naves industriales</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Casas</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Departamentos</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Terrenos</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Locales comerciales</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Terrenos para desarrollos</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+      <span>Naves industriales</span><svg class="spiral-mini" viewBox="0 0 24 24"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg>
+    </div>
+  </div>
+</section>
+
+<div class="horizonte" style="--from:var(--noche);--to:var(--marfil)" data-scrub="view" aria-hidden="true"></div>
+
+<!-- ============ 6.2 MANIFIESTO · TONALI ============ -->
+<section class="tonali s-light" id="tonali" aria-label="Qué significa Tonali">
+  <div class="manifest" id="manifest" data-scrub="sticky">
+    <div class="manifest__pin">
+      <svg class="manifest__spiral spiral spiral--ghost" viewBox="0 0 600 600" data-spiral data-r0="6" data-r1="290" data-turns="4.5" aria-hidden="true"></svg>
+      <div class="wrap manifest__in">
+        <p class="eyebrow">01 — Tonali</p>
+        <p class="manifest__txt" id="manifestTxt">Tonali viene del náhuatl <em>tonalli</em>: el calor del sol y el destino de cada persona. Por eso no vendemos metros cuadrados. Te ayudamos a encontrar el lugar donde tu vida se asienta, crece y da frutos.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <ul class="stats reveal" aria-label="Grupo Tonali México en datos">
+      <li><b data-count="7">7</b><span>días de atención a la semana</span></li>
+      <li><b data-count="3">3</b><span>plazas: Morelos, Acapulco y CDMX</span></li>
+      <li><b data-count="6">6</b><span>tipos de inmueble</span></li>
+      <li class="stats__wide"><b class="stats__range">$<span data-count="650">650</span> mil – $<span data-count="10">10</span> millones</b><span>rango de nuestro portafolio actual</span></li>
+    </ul>
+  </div>
+</section>
+
+<div class="horizonte" style="--from:var(--marfil);--to:var(--noche)" data-scrub="view" aria-hidden="true"></div>
+
+<!-- ============ 6.3 PORTAFOLIO ============ -->
+<section class="port s-dark grain" id="propiedades" data-scrub="sticky" aria-label="Portafolio de propiedades">
+  <div class="port__pin">
+    <div class="wrap port__head reveal">
+      <p class="eyebrow">02 — Portafolio</p>
+      <h2 class="h2">Propiedades que ya esperan <em>su sol</em></h2>
+      <p class="port__lead">Inmuebles reales con precio claro. Desliza y encuentra el tuyo.</p>
+    </div>
+
+    <div class="port__rail">
+      <ul class="port__track" id="portTrack" aria-label="Lista de propiedades">
+
+        <li class="pcard-li">
+        <article class="pcard" data-title="Casa en Brisas Guitarrón, Acapulco">
+          <img class="pcard__img" src="assets/img/021-whatsapp-image-20261221-174812.jpg" alt="Casa en Fracc. Brisas Guitarrón, Acapulco, con terraza, alberca y vista a la bahía" width="1600" height="1200" loading="lazy">
+          <div class="pcard__body">
+            <p class="pcard__zone">Acapulco · Guerrero</p>
+            <h3>Casa en Brisas Guitarrón</h3>
+            <p class="pcard__price">$10,000,000 <small>Se escuchan ofertas</small></p>
+            <ul class="chips"><li>400 m² terreno</li><li>4 recámaras</li><li>Alberca con jacuzzi</li></ul>
+            <div class="pcard__btns">
+              <a class="btn btn--gold btn--sm" data-wa data-msg="Hola, me interesa la casa en Brisas Guitarrón, Acapulco ($10,000,000). ¿Me pueden dar más información?" href="#contacto"><span>Me interesa</span></a>
+              <button class="btn btn--glass btn--sm" type="button" data-open="brisas" data-i="0" data-title="Casa en Brisas Guitarrón, Acapulco"><span>Ver fotos (12)</span></button>
+            </div>
+          </div>
+        </article>
+        </li>
+
+        <li class="pcard-li">
+        <article class="pcard" data-title="Casa Lantana, Temixco">
+          <svg class="pcard__img lantana draw" viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración conceptual de la fachada de Casa Lantana: muro de piedra, portón, ventanal y volumen con listones de madera">
+            <defs>
+              <linearGradient id="lanBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B2110"/><stop offset=".6" stop-color="#8E5E1F"/><stop offset="1" stop-color="#F4B01E"/></linearGradient>
+              <radialGradient id="lanSun"><stop offset="0" stop-color="#FFD66B"/><stop offset="1" stop-color="#F4B01E"/></radialGradient>
+            </defs>
+            <rect width="640" height="440" fill="url(#lanBg)"/>
+            <g class="lan-sun"><g class="lan-rays" stroke="#FFD66B" stroke-width="2" opacity=".55"><path d="M320 200V90M320 200V310M320 200H210M320 200H430M320 200L242 122M320 200L398 278M320 200L242 278M320 200L398 122"/></g><circle cx="320" cy="200" r="70" fill="url(#lanSun)"/></g>
+            <g fill="none" stroke="#FBF6EC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 400h600"/>
+              <path d="M120 300h400v100H120z"/>
+              <path d="M120 325h400M120 350h400M120 375h400"/>
+              <path d="M250 400V330h110v70M305 330v70"/>
+              <path d="M150 300V215h340v85"/>
+              <path d="M300 230h160v55H300zM340 230v55M380 230v55M420 230v55"/>
+              <path d="M170 215V150h300v65"/>
+              <path d="M190 156v54M210 156v54M230 156v54M250 156v54M270 156v54M290 156v54M310 156v54M330 156v54M350 156v54M370 156v54M390 156v54M410 156v54M430 156v54M450 156v54"/>
+              <path d="M150 140h340M150 124v16M490 124v16M150 124h340"/>
+              <path d="M90 400q-4-60 10-100M100 300q-30-20-50 0M100 300q30-25 55-5M100 300q-5-35-25-40M100 300q15-35 40-30"/>
+              <path d="M560 400q4-55-8-90M552 310q28-22 52 0M552 310q-30-22-54-2M552 310q4-34 24-40M552 310q-12-32-36-34"/>
+            </g>
+            <path class="lan-win" d="M300 230h160v55H300z"/>
+            <path class="lan-win" d="M170 215h0"/>
+          </svg>
+          <div class="pcard__body">
+            <p class="pcard__zone">Los Presidentes · Temixco, Morelos</p>
+            <h3>Casa Lantana</h3>
+            <p class="pcard__price">$5,300,000 <small>Ilustración conceptual · render en la ficha</small></p>
+            <ul class="chips"><li>Proyecto 2026</li><li>Temixco</li><li>Ficha PDF</li></ul>
+            <div class="pcard__btns">
+              <a class="btn btn--gold btn--sm" data-wa data-msg="Hola, me interesa Casa Lantana en Temixco, Morelos ($5,300,000). ¿Me pueden dar más información?" href="#contacto"><span>Me interesa</span></a>
+              <a class="btn btn--glass btn--sm" href="assets/docs/casa-lantana.pdf" download><span>Descargar ficha de Casa Lantana</span></a>
+            </div>
+          </div>
+        </article>
+        </li>
+
+        <li class="pcard-li">
+        <article class="pcard" data-title="Departamento Mar Villa, Costa Azul">
+          <img class="pcard__img" src="assets/img/032-whatsapp-image-20261221-174815.jpg" alt="Vista desde el balcón del departamento Mar Villa: albercas del condominio y la ciudad de Acapulco" width="1600" height="1200" loading="lazy">
+          <div class="pcard__body">
+            <p class="pcard__zone">Costa Azul · Acapulco</p>
+            <h3>Departamento Mar Villa</h3>
+            <p class="pcard__price">$3,350,000</p>
+            <ul class="chips"><li>140 m²</li><li>3 recámaras</li><li>Nivel 6 con elevador</li></ul>
+            <div class="pcard__btns">
+              <a class="btn btn--gold btn--sm" data-wa data-msg="Hola, me interesa el departamento Mar Villa en Costa Azul, Acapulco ($3,350,000). ¿Me pueden dar más información?" href="#contacto"><span>Me interesa</span></a>
+              <button class="btn btn--glass btn--sm" type="button" data-open="mar" data-i="0" data-title="Departamento Mar Villa, Costa Azul"><span>Ver fotos (7)</span></button>
+            </div>
+          </div>
+        </article>
+        </li>
+
+        <li class="pcard-li">
+        <article class="pcard" data-title="Locales, bodega y terreno en Temixco">
+          <img class="pcard__img pcard__img--low" src="assets/img/085-whatsapp-image-20261221-181409.jpg" alt="Fachada de dos locales comerciales y bodega sobre la vía federal en Temixco, Morelos" width="1600" height="1200" loading="lazy">
+          <div class="pcard__body">
+            <p class="pcard__zone">Vía federal · Temixco, Morelos</p>
+            <h3>Dos locales, bodega y terreno calle a calle</h3>
+            <p class="pcard__price">$2,800,000</p>
+            <ul class="chips"><li>2 locales</li><li>Bodega</li><li>Terreno de calle a calle</li></ul>
+            <div class="pcard__btns">
+              <a class="btn btn--gold btn--sm" data-wa data-msg="Hola, me interesan los dos locales, bodega y terreno en Temixco, Morelos ($2,800,000). ¿Me pueden dar más información?" href="#contacto"><span>Me interesa</span></a>
+              <button class="btn btn--glass btn--sm" type="button" data-open="temixco" data-i="0" data-title="Locales, bodega y terreno en Temixco"><span>Ver fotos (6)</span></button>
+            </div>
+          </div>
+        </article>
+        </li>
+
+        <li class="pcard-li">
+        <article class="pcard" data-title="Casa en Emiliano Zapata, Morelos">
+          <img class="pcard__img" src="assets/img/073-whatsapp-image-20261221-181219.jpg" alt="Jardín del conjunto de la casa en Emiliano Zapata, Morelos" width="1600" height="1200" loading="lazy">
+          <div class="pcard__body">
+            <p class="pcard__zone">Emiliano Zapata · Morelos</p>
+            <h3>Casa en Emiliano Zapata</h3>
+            <p class="pcard__price">$1,650,000</p>
+            <ul class="chips"><li>3 recámaras</li><li>2 baños</li><li>Alberca y garage</li></ul>
+            <div class="pcard__btns">
+              <a class="btn btn--gold btn--sm" data-wa data-msg="Hola, me interesa la casa en Emiliano Zapata, Morelos ($1,650,000). ¿Me pueden dar más información?" href="#contacto"><span>Me interesa</span></a>
+              <button class="btn btn--glass btn--sm" type="button" data-open="zapata" data-i="0" data-title="Casa en Emiliano Zapata, Morelos"><span>Ver fotos (7)</span></button>
+            </div>
+          </div>
+        </article>
+        </li>
+
+        <li class="pcard-li">
+        <article class="pcard" data-title="Terreno de 513 m², María Candelaria">
+          <img class="pcard__img" src="assets/img/053-whatsapp-image-20261221-180719.jpg" alt="Terreno de 513 metros cuadrados con pasto, pinos y aguacate en María Candelaria, Morelos" width="1600" height="1200" loading="lazy">
+          <div class="pcard__body">
+            <p class="pcard__zone">María Candelaria · junto a Montecasino</p>
+            <h3>Terreno de 513 m²</h3>
+            <p class="pcard__price">$650,000</p>
+            <ul class="chips"><li>513 m²</li><li>Entorno arbolado</li><li>Oportunidad</li></ul>
+            <div class="pcard__btns">
+              <a class="btn btn--gold btn--sm" data-wa data-msg="Hola, me interesa el terreno de 513 m² en María Candelaria, Morelos ($650,000). ¿Me pueden dar más información?" href="#contacto"><span>Me interesa</span></a>
+              <button class="btn btn--glass btn--sm" type="button" data-open="terreno" data-i="0" data-title="Terreno de 513 m², María Candelaria"><span>Ver fotos (3)</span></button>
+            </div>
+          </div>
+        </article>
+        </li>
+      </ul>
+    </div>
+
+    <div class="port__meta wrap" aria-hidden="true">
+      <p class="port__count"><b id="portIdx">01</b><span>/06</span></p>
+      <div class="port__bar"><i id="portBar"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6.4 INSIGNIA · BRISAS GUITARRÓN ============ -->
+<section class="brisas s-dark" id="brisas" aria-label="Propiedad insignia: casa en Brisas Guitarrón, Acapulco">
+  <div class="brisas__scrub" id="brisasScrub" data-scrub="sticky">
+    <div class="brisas__pin">
+      <div class="brisas__frame">
+        <img src="assets/img/021-whatsapp-image-20261221-174812.jpg" alt="Terraza abierta con alberca, jacuzzi y vista a la bahía de Acapulco desde la casa de Brisas Guitarrón" width="1600" height="1200" loading="lazy">
+        <div class="brisas__shade"></div>
+        <div class="brisas__txt wrap">
+          <p class="eyebrow">03 — Propiedad insignia · Acapulco</p>
+          <h2 class="h2">Despierta frente a <em>la bahía.</em></h2>
+          <p>Casa en Fracc. Brisas Guitarrón: 400 m² de construcción sobre 400 m² de terreno, alberca con jacuzzi y terraza con vista abierta a la bahía.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap brisas__ficha">
+    <div class="brisas__price reveal">
+      <p class="eyebrow">Precio de la casa</p>
+      <p class="brisas__num"><span data-count="10000000" data-fmt="money">$10,000,000</span></p>
+      <p class="pill">Se escuchan ofertas</p>
+    </div>
+    <ul class="feat">
+      <li class="reveal draw" data-d="0"><svg class="ico" viewBox="0 0 48 48"><path d="M4 36V14M4 28h40v8M44 36V24c0-4-4-6-8-6H20v10M10 22h6"/></svg><span>4 recámaras</span></li>
+      <li class="reveal draw" data-d="1"><svg class="ico" viewBox="0 0 48 48"><path d="M6 24h36c0 8-4 14-10 14H16C10 38 6 32 6 24zM12 24V12a4 4 0 0 1 8 0M14 42l2-4M34 42l-2-4"/></svg><span>3 baños completos + 2½</span></li>
+      <li class="reveal draw" data-d="2"><svg class="ico" viewBox="0 0 48 48"><path d="M8 26V18a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v8M4 26h40v10H4zM8 36v4M40 36v4"/></svg><span>Sala y comedor</span></li>
+      <li class="reveal draw" data-d="3"><svg class="ico" viewBox="0 0 48 48"><path d="M8 8h32v34H8zM8 20h32M16 12h4M16 26v8M32 26v8"/></svg><span>Cocina integral</span></li>
+      <li class="reveal draw" data-d="0"><svg class="ico" viewBox="0 0 48 48"><path d="M4 30c4-4 8-4 12 0s8 4 12 0 8-4 12 0M4 38c4-4 8-4 12 0s8 4 12 0 8-4 12 0M16 28V12a4 4 0 0 1 8 0M26 28V12a4 4 0 0 1 8 0"/></svg><span>Alberca con jacuzzi</span></li>
+      <li class="reveal draw" data-d="1"><svg class="ico" viewBox="0 0 48 48"><path d="M4 20h40M8 20v22M40 20v22M4 20l6-12h28l6 12M20 42V30h8v12"/></svg><span>Terraza con chapoteadero</span></li>
+      <li class="reveal draw" data-d="2"><svg class="ico" viewBox="0 0 48 48"><path d="M24 42V24M24 24c-10 0-14-8-8-14 3-3 6-3 8 0 2-3 5-3 8 0 6 6 2 14-8 14z"/></svg><span>Jardín</span></li>
+      <li class="reveal draw" data-d="3"><svg class="ico" viewBox="0 0 48 48"><path d="M24 6l16 12-16 24L8 18zM8 18h32M24 6v36"/></svg><span>Acabados en mármol</span></li>
+      <li class="reveal draw" data-d="0"><svg class="ico" viewBox="0 0 48 48"><path d="M8 14V8h6M34 8h6v6M40 34v6h-6M14 40H8v-6M16 16h16v16H16z"/></svg><span>400 m² de construcción</span></li>
+      <li class="reveal draw" data-d="1"><svg class="ico" viewBox="0 0 48 48"><path d="M24 6a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM24 14v10l7 5"/></svg><span>16 años de antigüedad</span></li>
+      <li class="reveal draw" data-d="2"><svg class="ico" viewBox="0 0 48 48"><path d="M6 42V20l10-8 10 8v22M26 42V26l8-6 8 6v16M2 42h44"/></svg><span>Zona residencial</span></li>
+      <li class="reveal draw" data-d="3"><svg class="ico" viewBox="0 0 48 48"><path d="M24 4l16 6v12c0 12-8 20-16 24C16 42 8 34 8 22V10zM17 24l5 5 9-10"/></svg><span>Seguridad 24/7 en el fraccionamiento</span></li>
+    </ul>
+    <div class="brisas__cta reveal">
+      <a class="btn btn--gold" data-wa data-msg="Hola, quiero conocer en persona la casa de Brisas Guitarrón, Acapulco. ¿Cuándo podríamos agendar una visita?" href="#contacto"><span>Quiero conocer esta casa en persona</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="btn btn--line" type="button" data-open="brisas" data-i="0" data-title="Casa en Brisas Guitarrón, Acapulco"><span>Ver las 12 fotos</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6.5 GALERÍA ============ -->
+<section class="gal s-dark grain" id="galeria" aria-label="Galería de la casa en Brisas Guitarrón">
+  <div class="wrap gal__head reveal">
+    <p class="eyebrow">Galería · Brisas Guitarrón</p>
+    <h2 class="h2">Recorre <em>cada rincón</em></h2>
+  </div>
+  <div class="wrap">
+    <div class="bento bento--a">
+      <figure class="tile t-w reveal" style="--c:1" data-open="brisas" data-i="2" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto: jacuzzi con mosaico azul">
+        <div class="tile__mask"><img data-speed="1" src="assets/img/003-whatsapp-image-20261221-174752.jpg" alt="Jacuzzi con mosaico azul en la terraza de la casa de Brisas Guitarrón" width="1600" height="900" loading="lazy"></div>
+      </figure>
+      <figure class="tile t-v reveal" data-d="1" data-open="brisas" data-i="9" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto vertical de la casa">
+        <div class="tile__mask"><img data-speed=".8" src="assets/img/004-whatsapp-image-20261221-174752.jpg" alt="Vista vertical de la casa de Brisas Guitarrón en Acapulco" width="900" height="1600" loading="lazy"></div>
+      </figure>
+      <figure class="tile reveal" data-d="1" data-open="brisas" data-i="1" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto: salas y alberca">
+        <div class="tile__mask"><img data-speed="1.1" src="assets/img/002-whatsapp-image-20261221-174751.jpg" alt="Salas de la terraza junto a la alberca de la casa de Brisas Guitarrón" width="1600" height="1200" loading="lazy"></div>
+      </figure>
+      <figure class="tile reveal" data-d="2" data-open="brisas" data-i="3" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto de la casa">
+        <div class="tile__mask"><img data-speed=".9" src="assets/img/006-whatsapp-image-20261221-174753.jpg" alt="Espacio de la casa en Brisas Guitarrón, Acapulco" width="1600" height="1200" loading="lazy"></div>
+      </figure>
+      <figure class="tile t-v2 reveal" data-d="2" data-open="brisas" data-i="10" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto vertical de la casa">
+        <div class="tile__mask"><img data-speed=".8" src="assets/img/014-whatsapp-image-20261221-174800.jpg" alt="Detalle vertical de la casa de Brisas Guitarrón" width="900" height="1600" loading="lazy"></div>
+      </figure>
+      <figure class="tile reveal" data-d="1" data-open="brisas" data-i="4" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto de la casa">
+        <div class="tile__mask"><img data-speed="1" src="assets/img/007-whatsapp-image-20261221-174754.jpg" alt="Interior y terraza de la casa de Brisas Guitarrón" width="1600" height="1200" loading="lazy"></div>
+      </figure>
+      <figure class="tile reveal" data-d="2" data-open="brisas" data-i="5" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto de la casa">
+        <div class="tile__mask"><img data-speed="1.1" src="assets/img/009-whatsapp-image-20261221-174754.jpg" alt="Ambiente de la casa en Brisas Guitarrón, Acapulco" width="1600" height="1200" loading="lazy"></div>
+      </figure>
+    </div>
+
+    <div class="gal__word" aria-hidden="true" data-scrub="view"><span>BRISAS · GUITARRÓN · BRISAS · GUITARRÓN</span></div>
+
+    <div class="bento bento--b">
+      <figure class="tile t-v3 reveal" data-open="brisas" data-i="11" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto vertical de la casa">
+        <div class="tile__mask"><img data-speed=".8" src="assets/img/026-whatsapp-image-20261221-174812.jpg" alt="Vista vertical de la casa de Brisas Guitarrón" width="900" height="1600" loading="lazy"></div>
+      </figure>
+      <figure class="tile t-w2 reveal" data-d="1" data-open="brisas" data-i="6" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto panorámica de la casa">
+        <div class="tile__mask"><img data-speed="1" src="assets/img/013-whatsapp-image-20261221-174759.jpg" alt="Panorámica de la casa de Brisas Guitarrón en Acapulco" width="1600" height="900" loading="lazy"></div>
+      </figure>
+      <figure class="tile reveal" data-d="1" data-open="brisas" data-i="7" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto de la casa">
+        <div class="tile__mask"><img data-speed="1.1" src="assets/img/023-whatsapp-image-20261221-174812.jpg" alt="Rincón de la casa de Brisas Guitarrón" width="1600" height="1200" loading="lazy"></div>
+      </figure>
+      <figure class="tile reveal" data-d="2" data-open="brisas" data-i="8" data-title="Casa en Brisas Guitarrón, Acapulco" tabindex="0" role="button" aria-label="Ampliar foto de la casa">
+        <div class="tile__mask"><img data-speed=".9" src="assets/img/029-whatsapp-image-20261221-174813.jpg" alt="Espacio exterior de la casa en Brisas Guitarrón" width="1600" height="1200" loading="lazy"></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="horizonte" style="--from:var(--noche);--to:var(--marfil)" data-scrub="view" aria-hidden="true"></div>
+
+<!-- ============ 6.6 SERVICIOS ============ -->
+<section class="svcs s-light sec" id="servicios" aria-label="Servicios inmobiliarios">
+  <div class="wrap">
+    <div class="svcs__head reveal">
+      <p class="eyebrow">04 — Lo que hacemos</p>
+      <h2 class="h2">Seis formas de <em>echar raíz</em></h2>
+    </div>
+    <ul class="svcs__grid">
+      <li class="reveal" data-d="0"><article class="svc draw">
+        <span class="svc__n">01</span>
+        <svg class="ico" viewBox="0 0 48 48"><path d="M4 22L24 6l20 16M9 20v20h30V20M20 40V28h8v12"/></svg>
+        <h3>Casas</h3><p>Desde la casa familiar con jardín hasta la residencia con alberca y vista a la bahía.</p>
+        <a class="svc__link" data-wa data-msg="Hola, me interesa ver casas en venta con Grupo Tonali México." href="#contacto">Ver opciones <span aria-hidden="true">→</span></a>
+      </article></li>
+      <li class="reveal" data-d="1"><article class="svc draw">
+        <span class="svc__n">02</span>
+        <svg class="ico" viewBox="0 0 48 48"><path d="M10 42V8h20v34M30 18h8v24M15 14h4M21 14h4M15 22h4M21 22h4M15 30h4M21 30h4M4 42h40"/></svg>
+        <h3>Departamentos</h3><p>Vida de condominio: elevador, alberca común y seguridad 24/7.</p>
+        <a class="svc__link" data-wa data-msg="Hola, me interesa ver departamentos en venta con Grupo Tonali México." href="#contacto">Ver opciones <span aria-hidden="true">→</span></a>
+      </article></li>
+      <li class="reveal" data-d="2"><article class="svc draw">
+        <span class="svc__n">03</span>
+        <svg class="ico" viewBox="0 0 48 48"><path d="M8 12h32v28H8zM8 26h32M24 12v28"/></svg>
+        <h3>Terrenos</h3><p>Superficies para construir tu patrimonio desde cero, con la medida que necesitas.</p>
+        <a class="svc__link" data-wa data-msg="Hola, me interesa ver terrenos en venta con Grupo Tonali México." href="#contacto">Ver opciones <span aria-hidden="true">→</span></a>
+      </article></li>
+      <li class="reveal" data-d="0"><article class="svc draw">
+        <span class="svc__n">04</span>
+        <svg class="ico" viewBox="0 0 48 48"><path d="M6 18L10 8h28l4 10zM8 18v4c0 3 5 3 5 0 0 3 5 3 5 0 0 3 5 3 5 0 0 3 5 3 5 0 0 3 5 3 5 0v-4M10 24v18h28V24M20 42V30h8v12"/></svg>
+        <h3>Locales comerciales</h3><p>Ubicaciones sobre vías de paso pensadas para que tu local atraiga clientes.</p>
+        <a class="svc__link" data-wa data-msg="Hola, me interesa ver locales comerciales con Grupo Tonali México." href="#contacto">Ver opciones <span aria-hidden="true">→</span></a>
+      </article></li>
+      <li class="reveal" data-d="1"><article class="svc draw">
+        <span class="svc__n">05</span>
+        <svg class="ico" viewBox="0 0 48 48"><path d="M6 42h36M10 42V20l10-6v28M20 42V10l12 6v26M32 42V24l8 4v14"/></svg>
+        <h3>Terrenos para desarrollos</h3><p>Superficies pensadas para proyectos habitacionales y comerciales.</p>
+        <a class="svc__link" data-wa data-msg="Hola, me interesan terrenos para desarrollos con Grupo Tonali México." href="#contacto">Ver opciones <span aria-hidden="true">→</span></a>
+      </article></li>
+      <li class="reveal" data-d="2"><article class="svc draw">
+        <span class="svc__n">06</span>
+        <svg class="ico" viewBox="0 0 48 48"><path d="M4 42h40M6 42V20L24 8l18 12v22M14 42V28h20v14M18 28v14M24 28v14M30 28v14"/></svg>
+        <h3>Naves industriales</h3><p>Espacio operativo para almacenar, producir y mover tu operación.</p>
+        <a class="svc__link" data-wa data-msg="Hola, me interesa ver naves industriales con Grupo Tonali México." href="#contacto">Ver opciones <span aria-hidden="true">→</span></a>
+      </article></li>
+    </ul>
+    <div class="svcs__cta reveal">
+      <a class="btn btn--dark" data-wa data-msg="Hola, quiero contarles qué tipo de inmueble busco." href="#contacto"><span>Cuéntanos qué buscas</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<div class="horizonte" style="--from:var(--marfil);--to:var(--noche)" data-scrub="view" aria-hidden="true"></div>
+
+<!-- ============ 6.7 PLAZAS ============ -->
+<section class="plazas s-dark grain sec" id="plazas" aria-label="Plazas donde trabajamos">
+  <div class="wrap">
+    <div class="plazas__head reveal">
+      <p class="eyebrow">05 — Dónde estamos</p>
+      <h2 class="h2">Tres plazas, <em>un mismo sol</em></h2>
+    </div>
+    <div class="plazas__stage reveal" id="plazasStage">
+      <article class="panel is-active" tabindex="0" aria-label="Acapulco">
+        <img class="panel__bg" src="assets/img/021-whatsapp-image-20261221-174812.jpg" alt="Casa con terraza y vista a la bahía de Acapulco" width="1600" height="1200" loading="lazy" style="object-position:60% 40%">
+        <div class="panel__shade"></div>
+        <h3 class="panel__name">Acapulco</h3>
+        <div class="panel__body">
+          <p>2 propiedades publicadas: casa y departamento.</p>
+          <a class="btn btn--gold btn--sm" data-wa data-msg="Hola, quiero ver opciones en Acapulco con Grupo Tonali México." href="#contacto"><span>Ver opciones en Acapulco</span></a>
+        </div>
+      </article>
+      <article class="panel" tabindex="0" aria-label="Morelos">
+        <img class="panel__bg" src="assets/img/073-whatsapp-image-20261221-181219.jpg" alt="Jardín de un conjunto residencial en Emiliano Zapata, Morelos" width="1600" height="1200" loading="lazy">
+        <div class="panel__shade"></div>
+        <h3 class="panel__name">Morelos</h3>
+        <div class="panel__body">
+          <p>4 propiedades publicadas: Temixco, Emiliano Zapata y María Candelaria.</p>
+          <a class="btn btn--gold btn--sm" data-wa data-msg="Hola, quiero ver opciones en Morelos con Grupo Tonali México." href="#contacto"><span>Ver opciones en Morelos</span></a>
+        </div>
+      </article>
+      <article class="panel panel--cdmx" tabindex="0" aria-label="Ciudad de México">
+        <svg class="panel__sky draw" viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <circle cx="280" cy="120" r="46" fill="#F4B01E"/>
+          <path d="M0 270h400M20 270V200h30v70M50 200l0-14h18v84M80 270V150h26v120M106 150l0-20h18v140M140 270V100h22v170M162 100l0-18h20v188M200 270V170h40v100M215 170v-30h10v30M255 270V120h26v150M281 120v-16h20v166M320 270V190h30v70M350 270V160h30v110"/>
+        </svg>
+        <div class="panel__shade"></div>
+        <h3 class="panel__name">Ciudad de México</h3>
+        <div class="panel__body">
+          <p>Pregunta por oportunidades en CDMX.</p>
+          <a class="btn btn--gold btn--sm" data-wa data-msg="Hola, quiero ver opciones en Ciudad de México con Grupo Tonali México." href="#contacto"><span>Ver opciones en CDMX</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="horizonte" style="--from:var(--noche);--to:var(--arena)" data-scrub="view" aria-hidden="true"></div>
+
+<!-- ============ 6.8 PRESUPUESTO ============ -->
+<section class="budget s-arena sec" id="presupuesto" aria-label="Calculadora de presupuesto">
+  <div class="wrap">
+    <div class="budget__head reveal">
+      <p class="eyebrow">06 — Tu presupuesto</p>
+      <h2 class="h2">Dime cuánto, <em>te digo dónde</em></h2>
+    </div>
+    <div class="budget__card reveal">
+      <label class="budget__lbl" for="budgetRange">Mi presupuesto aproximado</label>
+      <p class="budget__money" id="budgetMoney" aria-live="polite">$3,500,000</p>
+      <div class="slider" id="slider" style="--pct:.316">
+        <div class="slider__track"><i></i></div>
+        <input id="budgetRange" type="range" min="500000" max="10000000" step="50000" value="3500000" aria-describedby="budgetMsg">
+        <span class="slider__sun" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="10" fill="#F4B01E"/><g stroke="#FFD66B" stroke-width="2.4" stroke-linecap="round"><path d="M24 2v7M24 39v7M2 24h7M39 24h7M8.400 8.400l5 5M34.600 34.600l5 5M8.400 39.600l5-5M34.600 13.400l5-5"/></g></svg></span>
+        <div class="slider__ends" aria-hidden="true"><span>$500,000</span><span>$10,000,000</span></div>
+      </div>
+      <p class="budget__msg" id="budgetMsg" aria-live="polite">Con $3,500,000 puedes ver 4 propiedades.</p>
+      <ul class="bchips" id="bchips">
+        <li class="bchip on" data-price="10000000" data-name="Casa en Brisas Guitarrón"><img src="assets/img/021-whatsapp-image-20261221-174812.jpg" alt="" width="96" height="96" loading="lazy"><span><b>Casa en Brisas Guitarrón</b><i>$10,000,000</i></span></li>
+        <li class="bchip on" data-price="5300000" data-name="Casa Lantana"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#3B2110"/><circle cx="24" cy="24" r="9" fill="#F4B01E"/><path d="M8 38h32M14 38V28h20v10" fill="none" stroke="#FBF6EC" stroke-width="1.6"/></svg><span><b>Casa Lantana</b><i>$5,300,000</i></span></li>
+        <li class="bchip on" data-price="3350000" data-name="Departamento Mar Villa"><img src="assets/img/032-whatsapp-image-20261221-174815.jpg" alt="" width="96" height="96" loading="lazy"><span><b>Departamento Mar Villa</b><i>$3,350,000</i></span></li>
+        <li class="bchip on" data-price="2800000" data-name="Locales y bodega en Temixco"><img src="assets/img/085-whatsapp-image-20261221-181409.jpg" alt="" width="96" height="96" loading="lazy"><span><b>Locales y bodega en Temixco</b><i>$2,800,000</i></span></li>
+        <li class="bchip on" data-price="1650000" data-name="Casa en Emiliano Zapata"><img src="assets/img/073-whatsapp-image-20261221-181219.jpg" alt="" width="96" height="96" loading="lazy"><span><b>Casa en Emiliano Zapata</b><i>$1,650,000</i></span></li>
+        <li class="bchip on" data-price="650000" data-name="Terreno de 513 m²"><img src="assets/img/053-whatsapp-image-20261221-180719.jpg" alt="" width="96" height="96" loading="lazy"><span><b>Terreno de 513 m²</b><i>$650,000</i></span></li>
+      </ul>
+      <a class="btn btn--gold budget__cta" id="budgetCta" data-wa-dyn href="#contacto"><span>Ver lo que encaja con mi presupuesto</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6.9 PROCESO ============ -->
+<section class="proc s-light sec" id="proceso" data-scrub="view" aria-label="Cómo trabajamos">
+  <div class="wrap proc__grid">
+    <div class="proc__side">
+      <div class="proc__sticky reveal">
+        <p class="eyebrow">07 — Cómo trabajamos</p>
+        <h2 class="h2">De tu primer mensaje <em>a tus llaves</em></h2>
+        <svg class="proc__spiral spiral" viewBox="0 0 600 600" data-spiral data-r0="6" data-r1="260" data-turns="4" aria-hidden="true"></svg>
+      </div>
+    </div>
+    <div class="proc__main">
+      <div class="steps" id="steps" data-scrub="view">
+        <svg class="steps__line" viewBox="0 0 2 100" preserveAspectRatio="none" aria-hidden="true"><path d="M1 0V100" class="base"/><path d="M1 0V100" class="fill" pathLength="1"/></svg>
+        <span class="steps__sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5.500" fill="#F4B01E"/><g stroke="#F4B01E" stroke-width="1.5" stroke-linecap="round"><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.200 4.200l2.100 2.100M17.700 17.700l2.100 2.100M4.200 19.800l2.100-2.100M17.700 6.300l2.100-2.100"/></g></svg></span>
+        <ol class="steps__list">
+          <li class="step reveal"><b class="step__n">1</b><div><h3>Platícanos qué buscas</h3><p>Un mensaje por WhatsApp y entendemos tu zona, tu tipo de inmueble y tu presupuesto.</p></div></li>
+          <li class="step reveal"><b class="step__n">2</b><div><h3>Te mostramos opciones a tu medida</h3><p>Fotos, metros, precio y cuotas claras, sin vueltas.</p></div></li>
+          <li class="step reveal"><b class="step__n">3</b><div><h3>Visitamos juntos</h3><p>Conoces la propiedad en persona, con todas tus dudas resueltas.</p></div></li>
+          <li class="step reveal"><b class="step__n">4</b><div><h3>Negociamos con claridad</h3><p>Hablamos de precio y condiciones; en varias propiedades se escuchan ofertas.</p></div></li>
+          <li class="step reveal"><b class="step__n">5</b><div><h3>Firmas y recibes tus llaves</h3><p>Te acompañamos en el cierre para que lo único que falte sea mudarte.</p></div></li>
+        </ol>
+      </div>
+      <div class="proc__cta reveal">
+        <a class="btn btn--dark" data-wa data-msg="Hola, estoy listo para empezar: quiero platicarles qué estoy buscando." href="#contacto"><span>Empecemos con el paso 1</span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="horizonte" style="--from:var(--marfil);--to:var(--noche)" data-scrub="view" aria-hidden="true"></div>
+
+<!-- ============ 6.10 POR QUÉ TONALI ============ -->
+<section class="why s-dark grain sec" id="porque" aria-label="Por qué elegir a Grupo Tonali México">
+  <div class="wrap">
+    <div class="why__head reveal">
+      <p class="eyebrow">08 — Por qué Tonali</p>
+      <h2 class="h2">Una forma de comprar <em>más humana</em></h2>
+    </div>
+    <div class="why__stack">
+      <article class="why__card" style="--i:0">
+        <b class="why__n">01</b>
+        <div class="why__txt"><h3>Hablas con una persona</h3><p>Tu mensaje llega directo al equipo de Grupo Tonali México.</p></div>
+        <div class="viz viz--chat" aria-hidden="true"><span class="bub b1">Hola, busco casa</span><span class="bub b2">¡Claro! ¿En qué zona?</span><span class="bub b3">Acapulco o Morelos</span></div>
+      </article>
+      <article class="why__card" style="--i:1">
+        <b class="why__n">02</b>
+        <div class="why__txt"><h3>Datos claros desde el inicio</h3><p>Metros, recámaras, cuotas y precio por escrito, antes de visitar.</p></div>
+        <div class="viz viz--lines" aria-hidden="true"><i style="--w:92%"></i><i style="--w:68%"></i><i style="--w:80%"></i><i style="--w:54%"></i></div>
+      </article>
+      <article class="why__card" style="--i:2">
+        <b class="why__n">03</b>
+        <div class="why__txt"><h3>Portafolio para distintos bolsillos</h3><p>De $650,000 a $10,000,000: terrenos, casas, locales y residencias.</p></div>
+        <div class="viz viz--bars" aria-hidden="true"><i style="--h:18%"></i><i style="--h:32%"></i><i style="--h:46%"></i><i style="--h:64%"></i><i style="--h:84%"></i><i style="--h:100%"></i></div>
+      </article>
+      <article class="why__card" style="--i:3">
+        <b class="why__n">04</b>
+        <div class="why__txt"><h3>Siete días a la semana</h3><p>Lunes a domingo, de 8:00 a 19:00 h, para que tu agenda no sea el obstáculo.</p></div>
+        <div class="viz viz--arc" aria-hidden="true"><svg viewBox="0 0 200 110"><path d="M10 100A90 90 0 0 1 190 100" fill="none" stroke="rgba(244,176,30,.4)" stroke-width="1.500" stroke-dasharray="3 6"/><path d="M0 100h200" stroke="rgba(247,239,224,.3)" stroke-width="1"/></svg><i class="viz__sun"></i></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="horizonte" style="--from:var(--noche);--to:var(--arena)" data-scrub="view" aria-hidden="true"></div>
+
+<!-- ============ 6.11 FAQ ============ -->
+<section class="faq s-arena sec" id="faq" aria-label="Preguntas frecuentes">
+  <div class="wrap faq__grid">
+    <div class="faq__side reveal">
+      <p class="eyebrow">09 — Preguntas frecuentes</p>
+      <h2 class="h2">Lo que casi todos <em>preguntan</em></h2>
+      <a class="btn btn--dark" data-wa data-msg="Hola, tengo una duda sobre las propiedades de Grupo Tonali México." href="#contacto"><span>Tengo otra duda, escribirles ahora</span></a>
+    </div>
+    <div class="faq__list">
+      <details class="reveal"><summary>¿Qué tipos de inmueble manejan?<i aria-hidden="true"></i></summary><div class="faq__body"><p>Casas, departamentos, terrenos, locales comerciales, terrenos para desarrollos y naves industriales.</p></div></details>
+      <details class="reveal"><summary>¿En qué zonas trabajan?<i aria-hidden="true"></i></summary><div class="faq__body"><p>Trabajamos en Morelos, Acapulco y Ciudad de México.</p></div></details>
+      <details class="reveal"><summary>¿Puedo negociar el precio?<i aria-hidden="true"></i></summary><div class="faq__body"><p>En varias propiedades, como la casa de Brisas Guitarrón, se escuchan ofertas. Escríbenos y lo platicamos.</p></div></details>
+      <details class="reveal"><summary>¿Cómo agendo una visita?<i aria-hidden="true"></i></summary><div class="faq__body"><p>Por WhatsApp, indicando la propiedad que te interesa.</p></div></details>
+      <details class="reveal"><summary>¿Cuál es su horario?<i aria-hidden="true"></i></summary><div class="faq__body"><p>De lunes a domingo, de 8:00 a 19:00 h.</p></div></details>
+      <details class="reveal"><summary>¿Tienen más propiedades de las que veo aquí?<i aria-hidden="true"></i></summary><div class="faq__body"><p>El portafolio se actualiza. Cuéntanos qué buscas y te decimos qué hay disponible.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<div class="horizonte" style="--from:var(--arena);--to:var(--noche)" data-scrub="view" aria-hidden="true"></div>
+
+<!-- ============ 6.12 CONTACTO · ATARDECER ============ -->
+<section class="contact s-dark grain sec" id="contacto" aria-label="Contacto">
+  <canvas class="contact__dust" id="contactDust" aria-hidden="true"></canvas>
+  <svg class="contact__spiral spiral spiral--ghost" viewBox="0 0 600 600" data-spiral data-r0="6" data-r1="290" data-turns="4.5" aria-hidden="true"></svg>
+  <div class="contact__horizon" aria-hidden="true"></div>
+  <div class="wrap contact__grid">
+    <div class="contact__info reveal">
+      <p class="eyebrow">10 — Contacto</p>
+      <h2 class="h2">Tu lugar te está <em>esperando.</em></h2>
+      <p class="contact__lead">Cuéntanos qué buscas y te respondemos por WhatsApp con opciones reales, precio claro y fotos.</p>
+      <ul class="contact__list">
+        <li><span>WhatsApp</span><a data-wa data-msg="Hola, vi la página de Grupo Tonali México y quiero información." href="tel:+525572422238">55 7242 2238</a></li>
+        <li><span>Horario</span><b>Lunes a domingo · 8:00–19:00 h</b></li>
+        <li><span>Plazas</span><b>Morelos · Acapulco · Ciudad de México</b></li>
+        <li><span>Facebook</span><b>Grupo Tonali México Bienes Raíces · Dolores Baena</b></li>
+      </ul>
+    </div>
+    <div class="contact__form reveal" data-d="1" id="formWrap">
+      <form id="leadForm" class="form" novalidate>
+        <h3 class="form__t">Platícanos qué buscas</h3>
+        <div class="field"><label for="fNombre">Nombre</label><input id="fNombre" name="nombre" type="text" autocomplete="name" required minlength="2" placeholder="¿Cómo te llamas?"><small class="err" data-for="fNombre">Escribe tu nombre para saludarte.</small></div>
+        <div class="field"><label for="fTipo">¿Qué estás buscando?</label>
+          <select id="fTipo" name="tipo" required>
+            <option value="">Elige una opción</option>
+            <option>Casa</option><option>Departamento</option><option>Terreno</option><option>Local comercial</option><option>Terreno para desarrollo</option><option>Nave industrial</option><option>Aún no lo sé</option>
+          </select><small class="err" data-for="fTipo">Elige qué tipo de inmueble te interesa.</small></div>
+        <div class="field"><label for="fZona">¿En qué zona?</label>
+          <select id="fZona" name="zona"><option>Cualquiera</option><option>Morelos</option><option>Acapulco</option><option>Ciudad de México</option></select></div>
+        <div class="field"><label for="fPres">Presupuesto aproximado</label>
+          <select id="fPres" name="presupuesto"><option>Prefiero platicarlo</option><option>Hasta $1 millón</option><option>$1 a $3 millones</option><option>$3 a $6 millones</option><option>$6 a $10 millones o más</option></select></div>
+        <div class="field"><label for="fMsg">Mensaje (opcional)</label><textarea id="fMsg" name="mensaje" rows="3" placeholder="Cuéntanos un poco más si quieres"></textarea></div>
+        <button class="btn btn--gold form__btn" type="submit"><span class="btn__t">Mándame opciones por WhatsApp</span><svg class="btn__spin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12m0 0c1-2 4-1.500 4 1s-3 4-6 3-5-5-3-8 7-4 10 0"/></svg></button>
+        <p class="form__note">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ 6.13 PIE ============ -->
+<footer class="ft s-dark grain" aria-label="Pie de página">
+  <div class="ft__word" aria-hidden="true" data-scrub="view"><span>TONALI</span></div>
+  <div class="wrap ft__in">
+    <div class="ft__brand">
+      <a class="ft__logo" href="#inicio" aria-label="Volver al inicio"><img src="assets/logo.png" alt="Logotipo de Grupo Tonali México" width="454" height="310" loading="lazy"></a>
+      <p>Bienes raíces con calor de hogar en Morelos, Acapulco y Ciudad de México.</p>
+    </div>
+    <nav class="ft__nav" aria-label="Enlaces del pie">
+      <a href="#propiedades">Propiedades</a><a href="#servicios">Servicios</a><a href="#plazas">Plazas</a><a href="#proceso">Proceso</a><a href="#faq">FAQ</a><a href="#contacto">Contacto</a>
+    </nav>
+    <p class="ft__hours">Atención: lunes a domingo · 8:00–19:00</p>
+    <a class="btn btn--line btn--sm ft__top" href="#inicio"><span>Volver al inicio</span><svg class="arr arr--up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+  </div>
+  <p class="ft__copy">© 2026 Grupo Tonali México · Bienes Raíces</p>
+</footer>
+
+<!-- WhatsApp flotante -->
+<div class="wa" id="waFloat">
+  <p class="wa__tip" id="waTip" role="status">¿Hablamos? Te respondemos hoy</p>
+  <a class="wa__btn" data-wa data-msg="Hola, vi la página de Grupo Tonali México y quiero información." href="#contacto" aria-label="Escribir por WhatsApp a Grupo Tonali México">
+    <i class="wa__ring"></i><i class="wa__ring wa__ring--2"></i>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.400 8.600 3.400 15.500c0 2.400.7 4.700 1.900 6.600L3.200 29l7.100-1.900c1.800 1 3.800 1.500 5.700 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.900c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-4.200 1.100 1.100-4.100-.3-.4a10.200 10.200 0 0 1-1.600-5.400C5.500 9.900 10.200 5.300 16 5.300s10.500 4.600 10.500 10.200S21.800 25.900 16 25.900zm5.700-7.600c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.500 8.500 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.800 3.800 0 0 0-1.200 2.800c0 1.700 1.200 3.300 1.400 3.500s2.400 3.700 5.800 5.100c2.100.9 2.900.9 3.900.8.600-.1 1.900-.8 2.200-1.600s.3-1.400.2-1.600-.3-.2-.6-.4z"/></svg>
+  </a>
+</div>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Galería de fotos" hidden>
+  <button class="lb__x" id="lbX" type="button" aria-label="Cerrar galería"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button class="lb__nav lb__prev" id="lbPrev" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <figure class="lb__fig"><img id="lbImg" alt=""></figure>
+  <button class="lb__nav lb__next" id="lbNext" type="button" aria-label="Foto siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="lb__bar">
+    <span class="lb__count" id="lbCount"></span>
+    <span class="lb__title" id="lbTitle"></span>
+    <a class="btn btn--gold btn--sm" id="lbWa" data-wa-dyn href="#contacto" target="_blank" rel="noopener"><span>Preguntar por esta propiedad</span></a>
+  </div>
+</div>
+
+</body>
+</html>
